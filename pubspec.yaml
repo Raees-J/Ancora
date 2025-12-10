@@ -1,0 +1,44 @@
+name: ancora
+description: "Project Blueprint - High-Performance Local-First Tablet POS System"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.5.1
+  
+  # Local Database (NoSQL/MongoDB-like)
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+  
+  # Connectivity Detection
+  connectivity_plus: ^6.0.1
+  
+  # Hardware/Printing
+  esc_pos_utils: ^1.1.0
+  blue_thermal_printer: ^1.2.3
+  
+  # Utilities
+  path_provider: ^2.1.2
+  
+  # UUID Generation for externalId
+  uuid: ^4.3.3
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  
+  # Code Generation
+  build_runner: ^2.4.8
+  isar_generator: ^3.1.0+1
+
+flutter:
+  uses-material-design: true

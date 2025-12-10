@@ -1,0 +1,12 @@
+# Build configuration for code generation
+# This file specifies which files to generate code for
+
+targets:
+  $default:
+    builders:
+      isar_generator:
+        enabled: true
+        options:
+          # Generate code for Isar collections
+          generate_for:
+            - lib/models/*.dart
